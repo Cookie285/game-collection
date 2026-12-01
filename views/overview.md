@@ -9,8 +9,8 @@ _Updated 2026-12-01._
 | Platform | Owned | Ordered | Wishlist |
 |---|---|---|---|
 | [PC](platforms/pc.md) | 1 | 0 | 0 |
-| [Nintendo Switch 2](platforms/nintendo-switch-2.md) | 44 | 0 | 0 |
-| [Nintendo Switch](platforms/nintendo-switch.md) | 404 | 0 | 0 |
+| [Nintendo Switch 2](platforms/nintendo-switch-2.md) | 50 | 0 | 0 |
+| [Nintendo Switch](platforms/nintendo-switch.md) | 408 | 0 | 0 |
 | [Wii U](platforms/wii-u.md) | 12 | 0 | 0 |
 | [Nintendo 64](platforms/nintendo-64.md) | 7 | 0 | 0 |
 | [Nintendo 3DS](platforms/nintendo-3ds.md) | 6 | 0 | 0 |
@@ -25,15 +25,15 @@ _Updated 2026-12-01._
 | [PlayStation](platforms/playstation.md) | 17 | 0 | 0 |
 | [PlayStation Vita](platforms/playstation-vita.md) | 4 | 0 | 0 |
 | [PSP](platforms/psp.md) | 10 | 0 | 0 |
-| [Xbox Series X\|S](platforms/xbox-series-x-s.md) | 27 | 0 | 0 |
+| [Xbox Series X\|S](platforms/xbox-series-x-s.md) | 28 | 0 | 0 |
 | [Xbox One](platforms/xbox-one.md) | 60 | 0 | 0 |
 | [Xbox 360](platforms/xbox-360.md) | 20 | 0 | 3 |
 | [Xbox](platforms/xbox.md) | 3 | 0 | 2 |
-| **Total** | **882** | **1** | **5** |
+| **Total** | **893** | **1** | **5** |
 
 ## Buy plan
 
-⬜ 400 open · 🕒 4 ordered · ✅ 113 done — see [gaps.md](gaps.md)
+⬜ 398 open · 🕒 3 ordered · ✅ 116 done — see [gaps.md](gaps.md)
 
 ## Series
 
@@ -75,7 +75,7 @@ _Updated 2026-12-01._
 | Metal Gear | 7/9 | 2 |
 | Final Fantasy | 12/20 | 3 |
 | Kingdom Hearts | 1/7 |  |
-| Tales of | 6/10 | 1 |
+| Tales of | 7/10 | 1 |
 | Trails (The Legend of Heroes) | 7/14 | 3 |
 | Star Ocean | 4/6 |  |
 | NieR / Drakengard | 1/5 | 2 |
@@ -95,7 +95,7 @@ _Updated 2026-12-01._
 | Senran Kagura | 0/2 |  |
 | Harry Potter | 8/10 | 1 |
 | Ace Combat | 1/7 |  |
-| Call of Duty | 22/23 |  |
+| Call of Duty | 23/23 ✅ |  |
 | Battlefield | 10/10 ✅ |  |
 | Halo | 10/11 |  |
 | Gears of War | 8/8 ✅ |  |

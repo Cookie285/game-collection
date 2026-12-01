@@ -2,7 +2,7 @@
 
 # Nintendo Switch
 
-## Owned (404)
+## Owned (408)
 
 | Title | Edition | Format | Region | Completeness | Purchased | Notes |
 |---|---|---|---|---|---|---|
@@ -82,6 +82,7 @@
 | Cotton Reboot |  |  |  |  |  |  |
 | Crawlco Block Knockers |  |  |  |  |  |  |
 | Cruis'n Blast |  |  |  |  |  |  |
+| Culdcept The First Saturn Tribute |  |  |  |  |  |  |
 | Cult of the Lamb |  |  |  |  |  | Also owned on Steam (Cult of the Lamb) |
 | Daemon X Machina |  |  |  |  |  | Also owned on Steam (DAEMON X MACHINA) |
 | Danganronpa Decadence |  |  |  |  |  |  |
@@ -273,6 +274,7 @@
 | Pokémon Violet |  |  |  |  |  |  |
 | Potionomics |  |  |  |  |  |  |
 | Pretty Girls Game Collection |  |  |  |  |  |  |
+| Pretty Girls Game Collection 5 |  |  |  |  |  |  |
 | Pretty Girls Game Collection II |  |  |  |  |  |  |
 | Pretty Girls Game Collection IV |  |  |  |  |  |  |
 | Princess Peach: Showtime! |  |  |  |  |  |  |
@@ -336,6 +338,7 @@
 | Stellar Wanderer DX |  |  |  |  |  |  |
 | Strange Horticulture + Strange Antiquities |  |  |  |  |  |  |
 | Suikoden I & II HD Remaster: Gate Rune and Dunan Unification Wars |  |  |  |  |  |  |
+| Super Bomberman Collection |  |  |  |  |  |  |
 | Super Bullet Break |  |  |  |  |  |  |
 | Super Mario 3D All-Stars |  |  |  |  |  |  |
 | Super Mario 3D World + Bowser's Fury |  |  |  |  |  |  |
@@ -354,6 +357,7 @@
 | Taboo Trial |  |  |  |  |  |  |
 | Tactics Ogre: Reborn |  |  |  |  |  |  |
 | Tales of Berseria Remastered |  |  |  |  |  | Also owned on Steam (Tales of Berseria™) |
+| Tales of Eternia Remastered |  |  |  |  |  |  |
 | Tales of Graces f Remastered |  |  |  |  |  |  |
 | Tales Of Symphonia Remastered |  |  |  |  |  |  |
 | Tales of Vesperia: Definitive Edition |  |  |  |  |  |  |

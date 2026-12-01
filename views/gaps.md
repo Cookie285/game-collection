@@ -6,11 +6,11 @@ Curated in [`data/targets/`](../data/targets/). A target flips to ✅ automatica
 
 Legend: ⬜ open · 🕒 ordered / pre-ordered · ✅ done · ➖ skipped
 
-⬜ 400 open · 🕒 4 ordered · ✅ 113 done · ➖ 97 skip
+⬜ 398 open · 🕒 3 ordered · ✅ 116 done · ➖ 97 skip
 
 📀 = same title already owned on another platform (one copy per game!)
 
-## 🤔 Decide / watch (22)
+## 🤔 Decide / watch (20)
 
 | Title | Platform | Prio | Group | State | Plan / where | Owned on / note |
 |---|---|---|---|---|---|---|
@@ -20,11 +20,9 @@ Legend: ⬜ open · 🕒 ordered / pre-ordered · ✅ done · ➖ skipped
 | Tales of Arise | PlayStation 5, Nintendo Switch 2 | high | PS5 gaps – Multiplatform | undecided | PS5 disc; new or used, only at a really good price | owned on Steam (Tales of ARISE) – only if very cheap, new or used · Decision: Switch = Switch 2 Game-Key Card incl. Beyond the Dawn; PS = PS5 disc (DLC separate); suggestion: Your call – Switch 2 includes the DLC; PS5 gives you a real disc. · Missing modern Tales entry. · Other versions: Switch 2 Beyond the Dawn Ed. (May 2026) = Game-Key Card · Check if a PS5 'Beyond the Dawn' disc edition exists; else DLC digital · Decide: Switch 2 GKC (incl. DLC) vs PS5 disc · No separate PS5 'Beyond the Dawn' disc edition found — DLC still separate on PS5 (checked 2026-09-28) · Still no PS5 'Beyond the Dawn' disc — the PS5 Beyond the Dawn editions are digital only (checked 2026-10-01) · Xbox Play Anywhere: no (checked 2026-10-02) · Still no publisher-confirmed PS5 Beyond the Dawn disc (only an unsourced price-tracker entry); no Switch 2 full-cart reprint (checked 2026-11-01) |
 | Metroid Ravenous | Nintendo Switch 2 | high | Switch 2 – upcoming Nintendo exclusive | watching | Switch 2 cart (check full cart vs Game-Key Card) | Suggested (Nintendo plan 2026-10-10): new 2D Metroid, out 28 Jan 2027; standard physical edition plus a Special Edition with amiibo and steel case. (checked 2026-10-10) · Still 28 Jan 2027. Special Edition (SteelBook + Samus amiibo) sold out at list price, resellers far above it, sporadic retailer restocks; retailer listings say the game is on a game card, but Nintendo hasn't stated full cart vs Game-Key Card (checked 2026-11-01) · Still 28 Jan 2027, no delay news (checked 2026-12-01) |
 | Pokémon Winds | Nintendo Switch 2 | high | Switch 2 – upcoming Nintendo exclusive | watching | Switch 2 cart (one version; check full cart vs Game-Key Card) | Suggested (Nintendo plan 2026-10-10): Gen 10, Switch 2 exclusive, 2027 (no date; November is only a leak); either version counts. (checked 2026-10-10) · Still 2027 only, no date, format not announced; the strongest leak (Centro Leaks, Jun 2026) points to Sep 2027 — the 'November' date was only fan expectation (checked 2026-11-01) · Still '2027' on Nintendo's store page, no date; only leaks (autumn / Sep 2027) (checked 2026-12-01) |
-| The Legend of Zelda: Ocarina of Time | Nintendo Switch 2 | high | Switch 2 – upcoming Nintendo exclusive | watching | Switch 2 cart (check full cart vs Game-Key Card) | Suggested (Nintendo plan 2026-10-10): Switch 2 remake, out 5 Nov 2026; physical edition at retail (format not confirmed yet). You own Ocarina of Time 3D (3DS). (checked 2026-10-10) · Still 5 Nov 2026; physical edition reported as a full game card, not a Game-Key Card (IGN via press — Nintendo's listing doesn't say Game-Key Card) (checked 2026-10-28) · Still 5 Nov 2026. Format still not officially confirmed: retail coverage (Netzwelt) calls it a regular game card, Nintendo's listing has no Game-Key Card label. The textured-foil cover is only guaranteed for pre-orders; later prints get the standard cover (checked 2026-11-01) · Released 5 Nov 2026 (reviews broadly very positive). Physical format still only press-reported as a full game card — no Nintendo statement found; check the box / Nintendo Life's Game-Key Card list before buying (checked 2026-12-01) |
 | Xenoblade Genesis | Nintendo Switch 2 | high | Switch 2 – upcoming Nintendo exclusive | watching | Switch 2 cart (check full cart vs Game-Key Card) | Suggested (Nintendo plan 2026-10-10): new Monolith Soft RPG, Switch 2 exclusive, 2027 (no date) — you own every Switch Xenoblade. (checked 2026-10-10) · Still 2027, no date, format not announced (checked 2026-11-01) · Still 2027, no date found (checked 2026-12-01) |
 | Fire Emblem: Three Houses | Nintendo Switch | high | Switch gaps – Nintendo exclusive | undecided | Switch cart; used preferred | Suggested (Nintendo plan 2026-10-10): the one mainline Switch Fire Emblem missing — you own Engage, Fortune's Weave and Three Hopes (its Warriors spin-off). |
 | Metroid Dread | Nintendo Switch | high | Switch gaps – Nintendo exclusive | undecided | Switch cart; used preferred | Suggested (Nintendo plan 2026-10-10): the last 2D Metroid before Metroid Ravenous (Jan 2027); you own Prime Remastered and Prime 4. |
-| Tales of Eternia Remastered | Nintendo Switch | medium | Buy elsewhere (not PlayStation) | watching | Switch cart (EU physical) | Suggested (review 2026-10-01): Tales of Eternia (tracked, not owned) remastered — 16 Oct 2026 on PS4, PS5, Xbox, Switch, Switch 2, PC. Physical only in Europe / Japan: Switch = full cart, Switch 2 = Game-Key Card, PS5 disc. JRPG rule → Switch cart (checked 2026-10-01) · Released 16 Oct 2026; EU Switch version is a full cartridge (UK retail listings), Switch 2 = Game-Key Card (checked 2026-12-01) |
 | Halo: Campaign Evolved | Xbox Series X\|S | medium | First-party | watching | Xbox Series X disc when on sale | 📀 owned on PlayStation 5 · scope layer 1 (Halo / Halo Studios); Owned on PS5; last Halo made by Halo Studios (next Halo moves to Activision, Sep 2026) · Released 28 Jul 2026 on Xbox Series X\|S, PS5 and Steam; physical disc confirmed at retail for both Xbox Series X and PS5 (GameStop) (checked 2026-09-28) · UK retail Xbox Series X standard edition = disc + content download (Amazon UK, ShopTo) (checked 2026-10-01) · No new Halo announced; the next Halo is developed by Activision (Xbox memo, 22 Sep 2026); a final free Campaign Evolved update is only rumoured (checked 2026-11-01) · Released 28 Jul 2026 (Xbox Series, PS5, PC) — no longer upcoming (checked 2026-12-01) |
 | Otogi 2: Immortal Warriors | Xbox | medium | OG Xbox BC | watching | disc (store status unverified, likely disc only) | Xbox Store: BC (Xbox One/Series X\|S, added Nov 2021 for Xbox's 20th anniversary) and still purchasable digitally today — not disc-only; B – OG Xbox exclusive, BC; On my wish list (checked 2026-09-28) · No 2026 delisting news; still BC + digitally listed (checked 2026-10-01) · No delisting announced; still BC + digitally listed (checked 2026-11-01) |
 | Otogi: Myth of Demons | Xbox | medium | OG Xbox BC | watching | disc (store status unverified, likely disc only) | Xbox Store: BC (Xbox One/Series X\|S, added Nov 2021 for Xbox's 20th anniversary) and still purchasable digitally today — not disc-only; B – OG Xbox exclusive, BC; On my wish list (checked 2026-09-28) · No 2026 delisting news; still BC + digitally listed (checked 2026-10-01) · No delisting announced; still BC + digitally listed (checked 2026-11-01) |
@@ -83,7 +81,7 @@ Legend: ⬜ open · 🕒 ordered / pre-ordered · ✅ done · ➖ skipped
 | Sonic & All-Stars Racing Transformed | Xbox 360 | high | Xbox 360 BC |  | disc (delisted – not buyable in store) | Xbox Store: DISC ONLY (delisted); C – multiplatform, no modern version |
 | Spec Ops: The Line | Xbox 360 | high | Xbox 360 BC |  | disc (delisted – not buyable in store) | Xbox Store: DISC ONLY (delisted 2024); C – multiplatform, no modern version; Disc is the only legal copy on any platform |
 
-## ⬜ Open by group (400)
+## ⬜ Open by group (398)
 
 ### Activision / Blizzard (10)
 
@@ -115,11 +113,10 @@ Legend: ⬜ open · 🕒 ordered / pre-ordered · ✅ done · ➖ skipped
 | The Evil Within | Xbox One | someday | undecided | used disc | Suggested (scope layer 3, pre-acquisition). Tango – 360 disc also exists |
 | The Evil Within 2 | Xbox One | someday | undecided | used disc | Suggested (scope layer 3, pre-acquisition). Tango |
 
-### Buy elsewhere (not PlayStation) (52)
+### Buy elsewhere (not PlayStation) (51)
 
 | Title | Platform | Prio | State | Plan / where | Owned on / note |
 |---|---|---|---|---|---|
-| Tales of Eternia Remastered | Nintendo Switch | medium | watching | Switch cart (EU physical) | Suggested (review 2026-10-01): Tales of Eternia (tracked, not owned) remastered — 16 Oct 2026 on PS4, PS5, Xbox, Switch, Switch 2, PC. Physical only in Europe / Japan: Switch = full cart, Switch 2 = Game-Key Card, PS5 disc. JRPG rule → Switch cart (checked 2026-10-01) · Released 16 Oct 2026; EU Switch version is a full cartridge (UK retail listings), Switch 2 = Game-Key Card (checked 2026-12-01) |
 | Ace Combat 7: Skies Unknown | Nintendo Switch | low |  | Switch cart | Buy on Switch instead of PlayStation – Switch physical (You own Assault Horizon (PS3)) |
 | Assassin's Creed III Remastered | Nintendo Switch | low |  | Switch cart | Buy on Switch instead of PlayStation – Switch physical (AC series) |
 | Assassin's Creed: The Ezio Collection | Nintendo Switch | low |  | Switch cart | Buy on Switch instead of PlayStation – Switch physical (AC series) |
@@ -589,13 +586,12 @@ Legend: ⬜ open · 🕒 ordered / pre-ordered · ✅ done · ➖ skipped
 |---|---|---|---|---|---|
 | Mario Kart World | Nintendo Switch 2 | medium | undecided | Switch 2 cart; used preferred | Suggested (Nintendo plan 2026-10-10): not in CLZ — check whether you own it digitally via a Switch 2 bundle. Multiplayer-leaning, see single-player focus. |
 
-### Switch 2 – upcoming Nintendo exclusive (5)
+### Switch 2 – upcoming Nintendo exclusive (4)
 
 | Title | Platform | Prio | State | Plan / where | Owned on / note |
 |---|---|---|---|---|---|
 | Metroid Ravenous | Nintendo Switch 2 | high | watching | Switch 2 cart (check full cart vs Game-Key Card) | Suggested (Nintendo plan 2026-10-10): new 2D Metroid, out 28 Jan 2027; standard physical edition plus a Special Edition with amiibo and steel case. (checked 2026-10-10) · Still 28 Jan 2027. Special Edition (SteelBook + Samus amiibo) sold out at list price, resellers far above it, sporadic retailer restocks; retailer listings say the game is on a game card, but Nintendo hasn't stated full cart vs Game-Key Card (checked 2026-11-01) · Still 28 Jan 2027, no delay news (checked 2026-12-01) |
 | Pokémon Winds | Nintendo Switch 2 | high | watching | Switch 2 cart (one version; check full cart vs Game-Key Card) | Suggested (Nintendo plan 2026-10-10): Gen 10, Switch 2 exclusive, 2027 (no date; November is only a leak); either version counts. (checked 2026-10-10) · Still 2027 only, no date, format not announced; the strongest leak (Centro Leaks, Jun 2026) points to Sep 2027 — the 'November' date was only fan expectation (checked 2026-11-01) · Still '2027' on Nintendo's store page, no date; only leaks (autumn / Sep 2027) (checked 2026-12-01) |
-| The Legend of Zelda: Ocarina of Time | Nintendo Switch 2 | high | watching | Switch 2 cart (check full cart vs Game-Key Card) | Suggested (Nintendo plan 2026-10-10): Switch 2 remake, out 5 Nov 2026; physical edition at retail (format not confirmed yet). You own Ocarina of Time 3D (3DS). (checked 2026-10-10) · Still 5 Nov 2026; physical edition reported as a full game card, not a Game-Key Card (IGN via press — Nintendo's listing doesn't say Game-Key Card) (checked 2026-10-28) · Still 5 Nov 2026. Format still not officially confirmed: retail coverage (Netzwelt) calls it a regular game card, Nintendo's listing has no Game-Key Card label. The textured-foil cover is only guaranteed for pre-orders; later prints get the standard cover (checked 2026-11-01) · Released 5 Nov 2026 (reviews broadly very positive). Physical format still only press-reported as a full game card — no Nintendo statement found; check the box / Nintendo Life's Game-Key Card list before buying (checked 2026-12-01) |
 | Xenoblade Genesis | Nintendo Switch 2 | high | watching | Switch 2 cart (check full cart vs Game-Key Card) | Suggested (Nintendo plan 2026-10-10): new Monolith Soft RPG, Switch 2 exclusive, 2027 (no date) — you own every Switch Xenoblade. (checked 2026-10-10) · Still 2027, no date, format not announced (checked 2026-11-01) · Still 2027, no date found (checked 2026-12-01) |
 | Kirby and the World Beyond | Nintendo Switch 2 | medium | watching | Switch 2 cart (check full cart vs Game-Key Card) | Suggested (Nintendo plan 2026-10-10): second 3D mainline Kirby (HAL), spring 2027, no date yet. (checked 2026-10-10) · Still spring 2027, no date, format not announced (checked 2026-11-01) · Still no exact date (spring 2027) (checked 2026-12-01) |
 
@@ -655,16 +651,15 @@ Legend: ⬜ open · 🕒 ordered / pre-ordered · ✅ done · ➖ skipped
 | Too Human | Xbox 360 | someday |  | digital (free) | Xbox Store: Digital (Xbox Store); A – first-party, no modern version; Free digitally on Xbox – check Full Library before buying |
 | Vanquish | Xbox 360 | someday |  | digital, Xbox Store sale (no key sellers for 360 titles) | Xbox Store: Digital (Xbox Store); C – multiplatform, no modern version |
 
-## 🕒 Ordered / pre-ordered (4)
+## 🕒 Ordered / pre-ordered (3)
 
 | Title | Platform | Prio | Group | State | Plan / where | Owned on / note |
 |---|---|---|---|---|---|---|
 | Fable | PlayStation 5 | high | PS5 gaps – Microsoft 1st-party |  | PS5 disc (pre-ordered) | Pre-ordered on PS5 (Xbox disc only if cheap later). · Already pre-ordered · Delayed to 23 Feb 2027 (PS5, Xbox Series, PC) (checked 2026-09-28) · Still 23 Feb 2027 (checked 2026-10-01) · Still 23 Feb 2027 (checked 2026-11-01) · Xbox Play Anywhere: yes (per Xbox Wire, via VGC) — only matters if you ever buy the Xbox disc (checked 2026-11-01) · Still 23 Feb 2027 (no delay news) (checked 2026-12-01) |
 | Grand Theft Auto VI | PlayStation 5 | high | PS5 gaps – Multiplatform |  | PS5 (pre-ordered) — the boxed release is code-in-a-box (no disc) | Continues your GTA run (IV/V PS3, LCS/VCS PSP). No PC version at launch. · Other versions: No Switch; PC later · Standard disc · Release date reaffirmed by Take-Two · Still 19 Nov 2026 — Take-Two reaffirmed in Aug 2026 (checked 2026-09-28) · Still 19 Nov 2026 — Take-Two reaffirmed 'no further delay' at the Sep 2026 shareholder meeting; pre-orders open since 25 Jun 2026 (Standard / Ultimate); pre-load from 12 Nov (checked 2026-10-01) · CORRECTION: the boxed PS5 / Xbox release contains no disc, only a download code (Rockstar, Jun 2026 — anti-leak; boxes in stores 12 Nov for pre-loading). The earlier 'Standard disc' was wrong. A later disc release is only rumoured and Take-Two has denied it (checked 2026-10-01) · Still 19 Nov 2026. The 'disc later' reports trace back to a Rockstar support e-mail that meant the code-in-a-box edition; no disc SKU is announced, a December disc is only a leak (checked 2026-10-06) · DECIDED 2026-10-10 (gta6-preorder): pre-ordered on PS5 · Still 19 Nov 2026; launch trailer 15 Oct, no new delay (checked 2026-10-28) · Still 19 Nov 2026 (Take-Two Q1 FY27 filing; not gold yet in late Oct but date held); still code-in-a-box, pre-load 12 Nov; no disc SKU — a December disc is still only a PPE.pl rumour (checked 2026-11-01) · Launched 19 Nov 2026 (Rockstar: record day-one sales). Box is still code-only — Rockstar support FAQ: 'a disc will not be included in the box'. No disc edition announced; the December disc is still only a PPE.pl / Graczdari rumour (checked 2026-12-01) |
-| Call of Duty: Modern Warfare 4 | Xbox Series X\|S | high | Series runs – Call of Duty |  | Xbox Series X disc (pre-order candidate) | Suggested (review 2026-09-28): next entry of the complete Xbox CoD run — Infinity Ward, 23 Oct 2026. Also on PS5, PS4/Xbox One and Switch 2; the shooter rule keeps it on Xbox. · Still 23 Oct 2026. Xbox Series X standard edition = disc, content download required (Vault Edition digital only). Switch 2 retail = code-in-a-box (checked 2026-10-01) · Released 23 Oct 2026 as planned; Xbox Series X disc needs a large content download (~163–194 GB reported). Not in the 2026-10-28 CLZ import — still shown as pre-ordered until the copy is in CLZ. Xbox Play Anywhere: yes (Xbox store page). Disc-to-Digital support not confirmed (checked 2026-11-01) |
 | Final Fantasy VII Revelation | PlayStation 5 | medium | Buy elsewhere (not PlayStation) |  | PS5 disc (pre-ordered) | Suggested (review 2026-09-28): FF VII Remake part 3 — 8 Apr 2027, simultaneous on Switch 2, PS5, Xbox Series, PC. Physical format on Switch 2 not known yet (the series plan puts VII on Switch). · Switch 2 physical = Game-Key Card (~130 GB download); PS5 = one disc, download required; physical needs extra data on every format → see decision ff7-revelation-platform (checked 2026-10-01) · DECIDED 2026-10-10 (ff7-revelation-platform): pre-ordered on PS5 disc · Still 8 Apr 2027 (checked 2026-11-01) · Still 8 Apr 2027, no delay news (checked 2026-12-01) |
 
-## ✅ Done (113)
+## ✅ Done (116)
 
 <details><summary>show</summary>
 
@@ -680,7 +675,10 @@ Legend: ⬜ open · 🕒 ordered / pre-ordered · ✅ done · ➖ skipped
 | Gears of War: E-Day | Xbox Series X\|S | high | First-party |  | Pre-ordered (Xbox) | Xbox Series X\|S |
 | Days Gone | PlayStation 4 | high | PS4 gaps – Sony 1st-party |  | PS4 disc; used preferred (price limit not set yet) | PlayStation 4 |
 | Detroit: Become Human | PlayStation 4 | high | PS4 gaps – Sony-published |  | PS4 disc; used preferred (price limit not set yet) | PlayStation 4 |
+| Call of Duty: Modern Warfare 4 | Xbox Series X\|S | high | Series runs – Call of Duty |  | Xbox Series X disc (pre-order candidate) | Xbox Series X\|S |
+| The Legend of Zelda: Ocarina of Time | Nintendo Switch 2 | high | Switch 2 – upcoming Nintendo exclusive |  | Switch 2 cart (check full cart vs Game-Key Card) | Nintendo Switch 2 |
 | Forza Horizon | Xbox 360 | high | Xbox 360 BC |  |  | Xbox 360 |
+| Tales of Eternia Remastered | Nintendo Switch | medium | Buy elsewhere (not PlayStation) |  | Switch cart (EU physical) | Nintendo Switch |
 | Gears 5 | Xbox One | medium | Checklist (Disc-to-Digital) + First-party |  |  | Xbox One |
 | Gears of War 4 | Xbox One | medium | Checklist (Disc-to-Digital) + First-party |  |  | Xbox One |
 | Gears of War: Ultimate Edition | Xbox One | medium | Checklist (Disc-to-Digital) + First-party |  |  | Xbox One |

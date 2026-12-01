@@ -2,7 +2,7 @@
 
 # Nintendo Switch 2
 
-## Owned (44)
+## Owned (50)
 
 | Title | Edition | Format | Region | Completeness | Purchased | Notes |
 |---|---|---|---|---|---|---|
@@ -13,6 +13,7 @@
 | Brigandine Abyss |  |  |  |  |  |  |
 | Bubsy 4D |  |  |  |  |  |  |
 | Card-en-Ciel |  |  |  |  |  |  |
+| COTTOn RockWithYou -ORIENTAL NIGHT DREAMS |  |  |  |  |  |  |
 | Culdcept Begins |  |  |  |  |  |  |
 | Cyberpunk 2077: Ultimate Edition |  |  |  |  |  | Also owned on Steam (Cyberpunk 2077) |
 | Daemon X Machina: Titanic Scion |  |  |  |  |  | Also owned on Steam (Daemon X Machina: Titanic Scion) |
@@ -23,6 +24,7 @@
 | FZ: Formation Z |  |  |  |  |  |  |
 | Granblue Fantasy: Relink - Endless Ragnarok |  |  |  |  |  |  |
 | Hades II |  |  |  |  |  | Also owned on Steam (Hades II) |
+| Harvest Moon: Echoes of Teradea |  |  |  |  |  |  |
 | Hyrule Warriors: Age of Imprisonment |  |  |  |  |  |  |
 | Kirby Air Riders |  |  |  |  |  |  |
 | Lies of P: Complete Edition |  |  |  |  |  |  |
@@ -39,14 +41,18 @@
 | Outbound |  |  |  |  |  |  |
 | Pokemon Legends: Z-A |  |  |  |  |  |  |
 | Pokémon Pokopia |  |  |  |  |  |  |
+| Ratatan |  |  |  |  |  |  |
 | Rune Factory: Guardians of Azuma |  |  |  |  |  |  |
 | Splatoon Raiders |  |  |  |  |  |  |
 | Star Fox |  |  |  |  |  |  |
+| Starsand Island |  |  |  |  |  |  |
 | Steins;Gate Re:Boot |  |  |  |  |  |  |
 | Story Of Seasons: Grand Bazaar |  |  |  |  |  |  |
 | The Elder Scrolls IV: Oblivion Remastered |  |  |  |  |  |  |
+| The Legend of Zelda: Ocarina of Time |  |  |  |  |  |  |
 | Trails In The Sky 2nd Chapter |  |  |  |  |  |  |
 | Truxton Extreme |  |  |  |  |  |  |
+| Viractal |  |  |  |  |  |  |
 | Wanderstop |  |  |  |  |  |  |
 | Yooka-Replaylee |  |  |  |  |  |  |
 | Yoshi and the Mysterious Book |  |  |  |  |  |  |

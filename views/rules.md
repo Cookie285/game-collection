@@ -74,9 +74,9 @@ Platform order: PC (best graphics) → Nintendo (best physical line-up) → what
 
 _Why:_ Each game is bought once, on the platform where it plays or collects best.
 
-77 targets — ⬜ 52 · 🕒 1 · ✅ 6 · ➖ 18
+77 targets — ⬜ 51 · 🕒 1 · ✅ 7 · ➖ 18
 
-<details><summary>52 open</summary>
+<details><summary>51 open</summary>
 
 | Title | Platform | Prio | State |
 |---|---|---|---|
@@ -117,7 +117,6 @@ _Why:_ Each game is bought once, on the platform where it plays or collects best
 | Sifu | Nintendo Switch | low |  |
 | Spyro Reignited Trilogy | Nintendo Switch | low |  |
 | Stray | Nintendo Switch | low |  |
-| Tales of Eternia Remastered | Nintendo Switch | medium | watching |
 | The Evil Within | xbox-modern | low |  |
 | The Evil Within 2 | xbox-modern | low |  |
 | The Legend of Heroes: Trails into Reverie | Nintendo Switch | low |  |
@@ -699,9 +698,9 @@ Switch is first choice for JRPGs and for anything that has a real Switch cart.
 
 _Why:_ Best physical line-up; carts are complete and play on Switch 2.
 
-73 targets — ⬜ 67 · 🕒 0 · ✅ 5 · ➖ 1
+73 targets — ⬜ 65 · 🕒 0 · ✅ 7 · ➖ 1
 
-<details><summary>67 open</summary>
+<details><summary>65 open</summary>
 
 | Title | Platform | Prio | State |
 |---|---|---|---|
@@ -752,11 +751,9 @@ _Why:_ Best physical line-up; carts are complete and play on Switch 2.
 | Skyrim Special Edition | Xbox One | someday |  |
 | Spyro Reignited Trilogy | Nintendo Switch | low |  |
 | Stray | Nintendo Switch | low |  |
-| Tales of Eternia Remastered | Nintendo Switch | medium | watching |
 | The Legend of Heroes: Trails into Reverie | Nintendo Switch | low |  |
 | The Legend of Heroes: Trails of Cold Steel III | Nintendo Switch | low |  |
 | The Legend of Heroes: Trails of Cold Steel IV | Nintendo Switch | low |  |
-| The Legend of Zelda: Ocarina of Time | Nintendo Switch 2 | high | watching |
 | Tomb Raider I-III Remastered Starring Lara Croft | Nintendo Switch | low |  |
 | Tomb Raider IV-VI Remastered | Nintendo Switch | low |  |
 | Tomodachi Life: Living the Dream | Nintendo Switch | low | undecided |
@@ -783,9 +780,9 @@ _Why:_ A Game-Key Card is only a download licence in a box; the disc is the real
 
 _Precedents:_ Pragmata, Onimusha: Way of the Sword, Full Metal Schoolgirl → PS5 · Bravely Default HD Remaster, Brigandine Abyss, Granblue Fantasy: Relink bought as GKC (JRPGs) · Kingdom Hearts Collection (Switch 2 GKC) → Kingdom Hearts All-In-One Package on PS4, every game on disc (2026-10-08)
 
-39 targets — ⬜ 35 · 🕒 1 · ✅ 3 · ➖ 0
+39 targets — ⬜ 33 · 🕒 1 · ✅ 5 · ➖ 0
 
-<details><summary>35 open</summary>
+<details><summary>33 open</summary>
 
 | Title | Platform | Prio | State |
 |---|---|---|---|
@@ -812,8 +809,6 @@ _Precedents:_ Pragmata, Onimusha: Way of the Sword, Full Metal Schoolgirl → PS
 | Resident Evil Requiem | PlayStation 5 | high |  |
 | Star Wars Outlaws | PlayStation 5 | medium |  |
 | Tales of Arise | PlayStation 5, Nintendo Switch 2 | high | undecided |
-| Tales of Eternia Remastered | Nintendo Switch | medium | watching |
-| The Legend of Zelda: Ocarina of Time | Nintendo Switch 2 | high | watching |
 | Tomb Raider: Legacy of Atlantis | PlayStation 5 | medium | watching |
 | Wo Long: Fallen Dynasty | PlayStation 5 | medium |  |
 | Xenoblade Genesis | Nintendo Switch 2 | high | watching |
@@ -1168,7 +1163,7 @@ Xbox is the shooter console: full Call of Duty and Battlefield runs. Beats Ninte
 
 _Why:_ Switch shooter ports are usually the weakest version.
 
-98 targets — ⬜ 50 · 🕒 1 · ✅ 44 · ➖ 3
+98 targets — ⬜ 50 · 🕒 0 · ✅ 45 · ➖ 3
 
 <details><summary>50 open</summary>
 
@@ -1309,7 +1304,7 @@ Xbox One / Series discs carry a Disc-to-Digital licence — a reason to buy Micr
 
 _Why:_ One revocable licence per disc; licence moves if the disc is claimed elsewhere → don't lend discs casually.
 
-56 targets — ⬜ 17 · 🕒 1 · ✅ 37 · ➖ 1
+56 targets — ⬜ 17 · 🕒 0 · ✅ 38 · ➖ 1
 
 <details><summary>17 open</summary>
 
@@ -1447,7 +1442,7 @@ Non-backward-compatible discs (PGR, Forza Motorsport 1–4, Jet Set Radio Future
 
 Code-in-a-box only sealed/new, at or below the Xbox Store sale price, EU/DACH box; redeem immediately; doesn't count toward disc runs.
 
-3 targets — ⬜ 0 · 🕒 2 · ✅ 1 · ➖ 0
+3 targets — ⬜ 0 · 🕒 1 · ✅ 2 · ➖ 0
 
 ### Digital-only → Game Pass first `digital-only-game-pass`
 
