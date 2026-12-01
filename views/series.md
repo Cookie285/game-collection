@@ -14,7 +14,7 @@ Mainline Zelda (no spin-offs)
 | ➖ | Zelda II: The Adventure of Link | 1987 | NES |
 | ➖ | The Legend of Zelda: A Link to the Past | 1991 | SNES (GBA re-release with Four Swords) |
 | ✅ | The Legend of Zelda: Link's Awakening | 1993 | Game Boy, Nintendo Switch |
-| ✅ | The Legend of Zelda: Ocarina of Time | 1998 | Nintendo 3DS |
+| ✅ | The Legend of Zelda: Ocarina of Time | 1998 | Nintendo 3DS, Nintendo Switch 2 |
 | ➖ | The Legend of Zelda: Majora's Mask | 2000 | N64; 3DS remake 2015 |
 | ➖ | The Legend of Zelda: Oracle of Seasons | 2001 | GBC pair — either counts |
 | ✅ | The Legend of Zelda: The Wind Waker | 2002 | Wii U |
@@ -535,7 +535,7 @@ Series Tracker tab
 | ✅ | Kingdom Hearts III | 2019 | PlayStation 4 |
 | ⬜ | Kingdom Hearts IV | 2027 | Late 2027, all platforms (review 2026-09-28) |
 
-## Tales of — 6/10 (+1 💻 Steam)
+## Tales of — 7/10 (+1 💻 Steam)
 
 Series Tracker tab – mainline entries released in the West
 
@@ -552,7 +552,7 @@ Series Tracker tab – mainline entries released in the West
 | ⬜ | Tales of Zestiria | 2015 |  |
 | ✅ | Tales of Berseria | 2016 | Nintendo Switch |
 | 💻 | Tales of Arise | 2021 | Owned on Steam; platform decision open |
-| ⬜ | Tales of Eternia | 2000 | ❓ only mentioned via the Switch 2 Game-Key Card list · Remastered 16 Oct 2026 — Switch full cart in EU (target) (checked 2026-10-01) |
+| ✅ | Tales of Eternia | 2000 | Nintendo Switch |
 
 ## Trails (The Legend of Heroes) — 7/14 (+3 💻 Steam)
 
@@ -838,7 +838,7 @@ Added 2026-10-02 (question ace-combat): numbered games PS1/PS2 → PAL discs, 6 
 | ➖ | Ace Combat X: Skies of Deception | 2006 | PSP – handhelds not collected |
 | ➖ | Ace Combat X2: Joint Assault | 2010 | PSP – handhelds not collected |
 
-## Call of Duty — 22/23
+## Call of Duty — 23/23
 
 Complete Xbox run, one copy per game, newest-gen pressing. Single-player focus; servers irrelevant. ❓ Call of Duty (2003, PC-only) and OG Xbox spin-offs (Finest Hour, Big Red One) were never discussed – not listed
 
@@ -867,7 +867,7 @@ Complete Xbox run, one copy per game, newest-gen pressing. Single-player focus; 
 | ✅ | Call of Duty: Black Ops 6 | 2024 | Xbox Series X\|S |
 | ✅ | Call of Duty: Black Ops 7 | 2025 | Xbox Series X\|S |
 | ➖ | Call of Duty: Modern Warfare 2 Campaign Remastered | 2020 | Digital-only – nothing to collect |
-| ⬜ | Call of Duty: Modern Warfare 4 | 2026 | Announced — 23 Oct 2026 (review 2026-09-28) |
+| ✅ | Call of Duty: Modern Warfare 4 | 2026 | Xbox Series X\|S |
 
 ## Battlefield — 10/10
 

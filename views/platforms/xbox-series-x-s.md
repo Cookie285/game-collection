@@ -2,7 +2,7 @@
 
 # Xbox Series X|S
 
-## Owned (27)
+## Owned (28)
 
 | Title | Edition | Format | Region | Completeness | Purchased | Notes |
 |---|---|---|---|---|---|---|
@@ -13,6 +13,7 @@
 | Bomb Rush Cyberfunk |  |  |  |  |  |  |
 | Call of Duty: Black Ops 6 |  |  |  |  |  | Also owned on Steam (Call of Duty®: Black Ops 6) |
 | Call of Duty: Black Ops 7 |  |  |  |  |  |  |
+| Call of Duty: Modern Warfare 4 |  |  |  |  |  |  |
 | Call of Duty: Modern Warfare II |  |  |  |  |  | Also owned on Steam (Call of Duty®: Modern Warfare® II) |
 | Call of Duty: Modern Warfare III |  |  |  |  |  | Also owned on Steam (Call of Duty®: Modern Warfare® III) |
 | Call of Duty: Vanguard |  |  |  |  |  |  |

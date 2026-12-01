@@ -2,6 +2,23 @@
 
 Newest first. Written automatically by `scripts/gamecoll.py import`.
 
+## 2026-12-01 — CLZ import
+
+Totals after import — Ordered: 1, Owned: 893, Wishlist: 5
+
+**Added** (11)
+- COTTOn RockWithYou -ORIENTAL NIGHT DREAMS — Nintendo Switch 2 · Owned
+- Harvest Moon: Echoes of Teradea — Nintendo Switch 2 · Owned
+- Ratatan — Nintendo Switch 2 · Owned
+- Starsand Island — Nintendo Switch 2 · Owned
+- The Legend of Zelda: Ocarina of Time — Nintendo Switch 2 · Owned
+- Viractal — Nintendo Switch 2 · Owned
+- Culdcept The First Saturn Tribute — Nintendo Switch · Owned
+- Pretty Girls Game Collection 5 — Nintendo Switch · Owned
+- Super Bomberman Collection — Nintendo Switch · Owned
+- Tales of Eternia Remastered — Nintendo Switch · Owned
+- Call of Duty: Modern Warfare 4 — Xbox Series X|S · Owned
+
 ## 2026-10-28 — CLZ import
 
 Totals after import — Ordered: 1, Owned: 882, Wishlist: 5
