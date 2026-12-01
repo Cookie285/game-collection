@@ -229,7 +229,7 @@ Series Tracker tab
 | ✅ | God of War: Ascension | 2013 | PlayStation 3 |
 | 💻 | God of War (2018) | 2018 | Also owned on Steam |
 | ✅ | God of War Ragnarök | 2022 | PlayStation 5 |
-| ⬜ | God of War: Laufey | 2027 | Faye-led narrative game; Santa Monica Studio; in development, announced Feb 2026 State of Play (checked 2026-09-28) · 16 Feb 2027, PS5, standard edition on disc (checked 2026-10-01) |
+| ⬜ | God of War: Laufey | 2027 | Faye-led narrative game; Santa Monica Studio; in development, announced Feb 2026 State of Play (checked 2026-09-28) · 16 Feb 2027, PS5, standard edition on disc (checked 2026-10-01) · Delayed to 20 May 2027 (checked 2026-12-01) |
 | ⬜ | God of War: Sons of Sparta | 2026 | 2D platformer, Mega Cat Studios; released 12 Feb 2026 alongside the Laufey reveal (checked 2026-09-28) |
 | ⬜ | God of War Trilogy Remake |  | Remakes of the Greek-era trilogy (GoW I–III); announced Feb 2026 State of Play, no date yet (checked 2026-09-28) |
 
