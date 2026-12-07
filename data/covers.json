@@ -3403,6 +3403,17 @@
 ],
 "pv": 2
 },
+"cotton rockwithyou oriental night dreams|Nintendo Switch 2": {
+"title": "COTTOn RockWithYou -ORIENTAL NIGHT DREAMS",
+"platform": "Nintendo Switch 2",
+"image": null,
+"igdb_id": null,
+"name": null,
+"plats": null,
+"score": 0,
+"checked": "2026-12-07",
+"v": 3
+},
 "crackdown 2|Xbox 360": {
 "title": "Crackdown 2",
 "platform": "Xbox 360",
@@ -3639,6 +3650,23 @@
 130,
 508
 ],
+"pv": 2
+},
+"culdcept the first saturn tribute|Nintendo Switch": {
+"title": "Culdcept The First Saturn Tribute",
+"platform": "Nintendo Switch",
+"image": "coc03d",
+"igdb_id": 388463,
+"name": "Culdcept The First Saturn Tribute",
+"plats": [
+6,
+130,
+167,
+169
+],
+"score": 7,
+"checked": "2026-12-07",
+"v": 3,
 "pv": 2
 },
 "cult of the lamb|Nintendo Switch": {
@@ -8113,6 +8141,24 @@
 21,
 24
 ],
+"pv": 2
+},
+"harvest moon echoes of teradea|Nintendo Switch 2": {
+"title": "Harvest Moon: Echoes of Teradea",
+"platform": "Nintendo Switch 2",
+"image": "cocxj5",
+"igdb_id": 400976,
+"name": "Harvest Moon: Echoes of Teradea",
+"plats": [
+6,
+130,
+167,
+169,
+508
+],
+"score": 7,
+"checked": "2026-12-07",
+"v": 3,
 "pv": 2
 },
 "haunting ground|PlayStation 2": {
@@ -13472,6 +13518,17 @@
 ],
 "pv": 2
 },
+"pretty girls game collection 5|Nintendo Switch": {
+"title": "Pretty Girls Game Collection 5",
+"platform": "Nintendo Switch",
+"image": null,
+"igdb_id": null,
+"name": null,
+"plats": null,
+"score": 0,
+"checked": "2026-12-07",
+"v": 3
+},
 "pretty girls game collection ii|Nintendo Switch": {
 "title": "Pretty Girls Game Collection II",
 "platform": "Nintendo Switch",
@@ -14026,6 +14083,23 @@
 167,
 169
 ],
+"pv": 2
+},
+"ratatan|Nintendo Switch 2": {
+"title": "Ratatan",
+"platform": "Nintendo Switch 2",
+"image": "cob22x",
+"igdb_id": 259339,
+"name": "Ratatan",
+"plats": [
+6,
+167,
+169,
+508
+],
+"score": 7,
+"checked": "2026-12-07",
+"v": 3,
 "pv": 2
 },
 "ratchet and clank future a crack in time|PlayStation 3": {
@@ -16752,6 +16826,24 @@
 ],
 "pv": 2
 },
+"starsand island|Nintendo Switch 2": {
+"title": "Starsand Island",
+"platform": "Nintendo Switch 2",
+"image": "co93z9",
+"igdb_id": 310885,
+"name": "Starsand Island",
+"plats": [
+6,
+14,
+167,
+169,
+508
+],
+"score": 7,
+"checked": "2026-12-07",
+"v": 3,
+"pv": 2
+},
 "state of decay 2|Xbox One": {
 "title": "State of Decay 2",
 "platform": "Xbox One",
@@ -17030,6 +17122,24 @@
 6,
 49
 ],
+"pv": 2
+},
+"super bomberman collection|Nintendo Switch": {
+"title": "Super Bomberman Collection",
+"platform": "Nintendo Switch",
+"image": "cobft2",
+"igdb_id": 388432,
+"name": "Super Bomberman Collection",
+"plats": [
+6,
+130,
+167,
+169,
+508
+],
+"score": 7,
+"checked": "2026-12-07",
+"v": 3,
 "pv": 2
 },
 "super bullet break|Nintendo Switch": {
@@ -19963,6 +20073,17 @@
 167
 ],
 "pv": 2
+},
+"viractal|Nintendo Switch 2": {
+"title": "Viractal",
+"platform": "Nintendo Switch 2",
+"image": null,
+"igdb_id": null,
+"name": null,
+"plats": null,
+"score": 0,
+"checked": "2026-12-07",
+"v": 3
 },
 "virtual girl world s end|Nintendo Switch": {
 "title": "VIRTUAL GIRL @ WORLD'S END",
