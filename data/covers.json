@@ -5,8 +5,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "1 2 switch|Nintendo Switch": {
@@ -1074,8 +1075,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "atelier dusk trilogy|Nintendo Switch": {
@@ -1192,8 +1194,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "atelier resleriana the red alchemist and the white guardian|Nintendo Switch": {
@@ -1408,8 +1411,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "balatro|Nintendo Switch": {
@@ -2123,8 +2127,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "blur|PlayStation 3": {
@@ -2494,8 +2499,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "cadence of hyrule crypt of the necrodancer featuring the legend of zelda|Nintendo Switch": {
@@ -3794,8 +3800,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "dark cloud|PlayStation 2": {
@@ -3926,8 +3933,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "days gone|PlayStation 4": {
@@ -4427,8 +4435,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "diablo iv|Xbox Series X|S": {
@@ -4722,8 +4731,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "disney tsum tsum festival|Nintendo Switch": {
@@ -4903,8 +4913,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "doom the classics collection|Nintendo Switch": {
@@ -5538,8 +5549,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "f zero maximum velocity|Game Boy Advance": {
@@ -5760,8 +5772,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "fantasy life i the girl who steals time|Nintendo Switch 2": {
@@ -5788,12 +5801,16 @@
 "fantasy tavern sextet vol 1 3 trilogy|Nintendo Switch": {
 "title": "Fantasy Tavern Sextet: Vol. 1-3 Trilogy",
 "platform": "Nintendo Switch",
-"image": null,
-"igdb_id": null,
-"name": null,
-"score": 0,
-"checked": "2026-09-28",
-"v": 3
+"image": "coc6cn",
+"igdb_id": 404465,
+"name": "Fantasy Tavern Sextet Vol. 1-3 Trilogy Pack",
+"plats": [
+130
+],
+"score": 6,
+"checked": "2026-12-28",
+"v": 3,
+"pv": 2
 },
 "far cry 2|PlayStation 3": {
 "title": "Far Cry 2",
@@ -6072,8 +6089,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "fifa 09|PlayStation 3": {
@@ -6111,8 +6129,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "final fantasy ix|Nintendo Switch": {
@@ -6546,8 +6565,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "forspoken|PlayStation 5": {
@@ -8095,8 +8115,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "harry potter and the philosopher s stone|PlayStation 2": {
@@ -8105,8 +8126,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "harry potter and the prisoner of azkaban|PlayStation 2": {
@@ -8346,8 +8368,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "hogwarts legacy|Nintendo Switch": {
@@ -8676,8 +8699,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "inazuma eleven victory road|Nintendo Switch": {
@@ -8814,8 +8838,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "iron man|PlayStation 3": {
@@ -9889,8 +9914,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "lost judgment|PlayStation 5": {
@@ -10252,8 +10278,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "maid of the dead|Nintendo Switch": {
@@ -10428,8 +10455,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "mario strikers battle league|Nintendo Switch": {
@@ -10951,8 +10979,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "metal gear solid master collection vol 2|PlayStation 5": {
@@ -10961,8 +10990,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "metal gear solid the legacy collection 1987 2012|PlayStation 3": {
@@ -10971,8 +11001,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "metal gear solid v the definitive experience|PlayStation 4": {
@@ -11440,8 +11471,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "monster hunter generations ultimate|Nintendo Switch": {
@@ -11748,8 +11780,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "need for speed hot pursuit|PlayStation 3": {
@@ -11832,8 +11865,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "neptunia reverse|PlayStation 5": {
@@ -12248,8 +12282,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "no more heroes iii|Nintendo Switch": {
@@ -12757,8 +12792,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "pawarumi|Nintendo Switch": {
@@ -12973,8 +13009,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "pikmin 3 deluxe|Nintendo Switch": {
@@ -13106,8 +13143,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "pokemon crystal version|Game Boy Color": {
@@ -13146,8 +13184,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "pokemon legends arceus|Nintendo Switch": {
@@ -13742,8 +13781,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "progress orders|Nintendo Switch": {
@@ -13788,8 +13828,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "project zero|PlayStation 2": {
@@ -14179,8 +14220,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "ratchet and clank|PlayStation 4": {
@@ -14204,8 +14246,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "rc stunt copter|PlayStation": {
@@ -14214,8 +14257,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "recore|Xbox One": {
@@ -14253,8 +14297,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "red dead redemption 2|PlayStation 4": {
@@ -14422,8 +14467,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "resident evil code veronica 2027 remake|PlayStation 5": {
@@ -14432,8 +14478,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "resident evil operation raccoon city|PlayStation 3": {
@@ -15562,8 +15609,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "shin megami tensei 5|Nintendo Switch": {
@@ -15616,8 +15664,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "shining soul ii|Game Boy Advance": {
@@ -15835,8 +15884,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "simon the sorcerer origins|Nintendo Switch": {
@@ -16135,8 +16185,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "sonic and all stars racing transformed|Xbox 360": {
@@ -16986,8 +17037,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "stranger of paradise final fantasy origin|PlayStation 5": {
@@ -18623,8 +18675,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "the tomb raider trilogy|PlayStation 3": {
@@ -18841,8 +18894,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "toaplan arcade collection vol 1|Nintendo Switch": {
@@ -19325,8 +19379,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "tomb raider iv vi remastered|Nintendo Switch": {
@@ -19335,8 +19390,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "tomb raider legacy of atlantis|PlayStation 5": {
@@ -19417,8 +19473,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "too human|Xbox 360": {
@@ -19848,8 +19905,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "until dawn|PlayStation 4": {
@@ -20913,8 +20971,9 @@
 "image": null,
 "igdb_id": null,
 "name": null,
+"plats": null,
 "score": 0,
-"checked": "2026-09-28",
+"checked": "2026-12-28",
 "v": 3
 },
 "ys viii lacrimosa of dana|Nintendo Switch": {
