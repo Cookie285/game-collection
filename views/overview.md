@@ -2,7 +2,7 @@
 
 # Overview
 
-_Updated 2026-12-01._
+_Updated 2027-01-01._
 
 ## By platform
 
@@ -33,7 +33,7 @@ _Updated 2026-12-01._
 
 ## Buy plan
 
-⬜ 398 open · 🕒 3 ordered · ✅ 116 done — see [gaps.md](gaps.md)
+⬜ 400 open · 🕒 3 ordered · ✅ 116 done — see [gaps.md](gaps.md)
 
 ## Series
 
@@ -76,7 +76,7 @@ _Updated 2026-12-01._
 | Final Fantasy | 12/20 | 3 |
 | Kingdom Hearts | 1/7 |  |
 | Tales of | 7/10 | 1 |
-| Trails (The Legend of Heroes) | 7/14 | 3 |
+| Trails (The Legend of Heroes) | 7/15 | 3 |
 | Star Ocean | 4/6 |  |
 | NieR / Drakengard | 1/5 | 2 |
 | Persona | 1/5 | 1 |

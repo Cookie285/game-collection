@@ -556,6 +556,12 @@ year = 2023
 optional = true
 note = "Listed under FromSoftware in the tracker, not a Souls game"
 
+[[series.entry]]
+title = "Armored Core: Prisoner's Vigil"
+year = 2027
+optional = true
+note = "Announced at The Game Awards 10 Dec 2026; PS5, Xbox Series, PC, 2027 (target) (checked 2027-01-01)"
+
 [[series]]
 platforms = ["playstation"]
 name = "Resident Evil"
@@ -992,6 +998,8 @@ note = "NTSC-only – can't play on PAL PS3"
 title = "Tales of the Abyss"
 year = 2005
 verify = "not on the checklist (3DS/PS2)"
+aliases = ["Tales of the Abyss Reprise"]
+note = "Remake 'Tales of the Abyss Reprise' announced 10 Dec 2026 for PS5, Xbox Series, Switch 2, PC, 2027 (target) (checked 2027-01-01)"
 
 [[series.entry]]
 title = "Tales of Vesperia"
@@ -1059,11 +1067,12 @@ note = "On Steam"
 title = "The Legend of Heroes: Trails in the Sky the 3rd"
 year = 2007
 verify = "not on the checklist"
+note = "Remake announced by Falcom, Dec 2026 (platforms / date not announced; Gematsu) (checked 2027-01-01)"
 
 [[series.entry]]
 title = "The Legend of Heroes: Trails from Zero"
 year = 2010
-note = "Owned (Switch)"
+note = "Owned (Switch) · Remake announced by Falcom, Dec 2026 (platforms / date not announced; Gematsu) (checked 2027-01-01)"
 
 [[series.entry]]
 title = "The Legend of Heroes: Trails to Azure"
@@ -1120,6 +1129,11 @@ note = "Spin-off; owned (Switch)"
 title = "Trails in the Sky 2nd Chapter"
 year = 2026
 note = "Switch physical 29 Sep 2026 (EU) (review 2026-09-28)"
+
+[[series.entry]]
+title = "The Legend of Heroes: Trails beyond the Horizon II"
+year = 2027
+note = "Announced Dec 2026 for PS5, Switch 2, PC: 2027 in Japan, no Western release or publisher yet, physical format unknown. Target once a Western release is announced (checked 2027-01-01)"
 
 [[series]]
 platforms = ["playstation", "nintendo"]

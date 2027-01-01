@@ -108,7 +108,7 @@ priority = "high"
 group = "Switch 2 – upcoming Nintendo exclusive"
 plan = "Switch 2 cart (check full cart vs Game-Key Card)"
 state = "watching"
-note = "Suggested (Nintendo plan 2026-10-10): new 2D Metroid, out 28 Jan 2027; standard physical edition plus a Special Edition with amiibo and steel case. (checked 2026-10-10) · Still 28 Jan 2027. Special Edition (SteelBook + Samus amiibo) sold out at list price, resellers far above it, sporadic retailer restocks; retailer listings say the game is on a game card, but Nintendo hasn't stated full cart vs Game-Key Card (checked 2026-11-01) · Still 28 Jan 2027, no delay news (checked 2026-12-01)"
+note = "Suggested (Nintendo plan 2026-10-10): new 2D Metroid, out 28 Jan 2027; standard physical edition plus a Special Edition with amiibo and steel case. (checked 2026-10-10) · Still 28 Jan 2027. Special Edition (SteelBook + Samus amiibo) sold out at list price, resellers far above it, sporadic retailer restocks; retailer listings say the game is on a game card, but Nintendo hasn't stated full cart vs Game-Key Card (checked 2026-11-01) · Still 28 Jan 2027, no delay news (checked 2026-12-01) · Still 28 Jan 2027; Special Edition = game + SteelBook + amiibo. No Game-Key Card label found in Nintendo or retailer listings, and it's Nintendo-developed (Nintendo's 2025 line: no Game-Key Cards for internally developed games), but Kirby shows Nintendo-published games can be GKC, so check the box (checked 2027-01-01)"
 exclusive = "nintendo"
 rules = ["switch-first", "gkc-not-physical"]
 
@@ -117,11 +117,12 @@ title = "Kirby and the World Beyond"
 platforms = ["Nintendo Switch 2"]
 priority = "medium"
 group = "Switch 2 – upcoming Nintendo exclusive"
-plan = "Switch 2 cart (check full cart vs Game-Key Card)"
+plan = "Switch 2: only a Game-Key Card exists, see question kirby-gkc"
 state = "watching"
-note = "Suggested (Nintendo plan 2026-10-10): second 3D mainline Kirby (HAL), spring 2027, no date yet. (checked 2026-10-10) · Still spring 2027, no date, format not announced (checked 2026-11-01) · Still no exact date (spring 2027) (checked 2026-12-01)"
+note = "Suggested (Nintendo plan 2026-10-10): second 3D mainline Kirby (HAL), spring 2027, no date yet. (checked 2026-10-10) · Still spring 2027, no date, format not announced (checked 2026-11-01) · Still no exact date (spring 2027) (checked 2026-12-01) · DATED: 4 Mar 2027 (Nintendo trailer, 1 Dec 2026). The physical edition is a Game-Key Card (~9.7 GB download; boxed copy priced $10 above the eShop version). Nintendo: 'we determine the most suitable format for each game based on its content'. HAL-developed, so Nintendo's 2025 'no Game-Key Cards for Nintendo-developed titles' line doesn't cover it. Switch 2 exclusive, no disc version anywhere → see question kirby-gkc (checked 2027-01-01)"
 exclusive = "nintendo"
 rules = ["switch-first", "gkc-not-physical"]
+versions = { "Nintendo Switch 2" = "gkc" }
 
 [[target]]
 title = "Pokémon Winds"
@@ -131,7 +132,7 @@ priority = "high"
 group = "Switch 2 – upcoming Nintendo exclusive"
 plan = "Switch 2 cart (one version; check full cart vs Game-Key Card)"
 state = "watching"
-note = "Suggested (Nintendo plan 2026-10-10): Gen 10, Switch 2 exclusive, 2027 (no date; November is only a leak); either version counts. (checked 2026-10-10) · Still 2027 only, no date, format not announced; the strongest leak (Centro Leaks, Jun 2026) points to Sep 2027 — the 'November' date was only fan expectation (checked 2026-11-01) · Still '2027' on Nintendo's store page, no date; only leaks (autumn / Sep 2027) (checked 2026-12-01)"
+note = "Suggested (Nintendo plan 2026-10-10): Gen 10, Switch 2 exclusive, 2027 (no date; November is only a leak); either version counts. (checked 2026-10-10) · Still 2027 only, no date, format not announced; the strongest leak (Centro Leaks, Jun 2026) points to Sep 2027 — the 'November' date was only fan expectation (checked 2026-11-01) · Still '2027' on Nintendo's store page, no date; only leaks (autumn / Sep 2027) (checked 2026-12-01) · Still '2027' only, no date announced (Nintendo store page) (checked 2027-01-01)"
 exclusive = "nintendo"
 rules = ["switch-first", "gkc-not-physical"]
 
@@ -142,7 +143,7 @@ priority = "high"
 group = "Switch 2 – upcoming Nintendo exclusive"
 plan = "Switch 2 cart (check full cart vs Game-Key Card)"
 state = "watching"
-note = "Suggested (Nintendo plan 2026-10-10): new Monolith Soft RPG, Switch 2 exclusive, 2027 (no date) — you own every Switch Xenoblade. (checked 2026-10-10) · Still 2027, no date, format not announced (checked 2026-11-01) · Still 2027, no date found (checked 2026-12-01)"
+note = "Suggested (Nintendo plan 2026-10-10): new Monolith Soft RPG, Switch 2 exclusive, 2027 (no date) — you own every Switch Xenoblade. (checked 2026-10-10) · Still 2027, no date, format not announced (checked 2026-11-01) · Still 2027, no date found (checked 2026-12-01) · Still '2027' only, no date announced (Nintendo store page) (checked 2027-01-01)"
 exclusive = "nintendo"
 rules = ["switch-first", "gkc-not-physical"]
 
