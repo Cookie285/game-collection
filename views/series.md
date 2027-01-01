@@ -428,6 +428,7 @@ Series Tracker tab (FromSoftware row)
 | ⬜ | Sekiro: Shadows Die Twice | 2019 |  |
 | 💻 | Elden Ring | 2022 | Owned on Steam – disc only if very cheap |
 | ➖ | Armored Core VI: Fires of Rubicon | 2023 | Listed under FromSoftware in the tracker, not a Souls game |
+| ➖ | Armored Core: Prisoner's Vigil | 2027 | Announced at The Game Awards 10 Dec 2026; PS5, Xbox Series, PC, 2027 (target) (checked 2027-01-01) |
 
 ## Resident Evil — 9/12
 
@@ -544,7 +545,7 @@ Series Tracker tab – mainline entries released in the West
 | ✅ | Tales of Symphonia | 2003 | Nintendo Switch |
 | ➖ | Tales of Symphonia: Dawn of the New World | 2008 | Sequel/escort title; only via Chronicles (PS3) |
 | ➖ | Tales of Legendia | 2005 | NTSC-only – can't play on PAL PS3 |
-| ⬜ | Tales of the Abyss | 2005 | ❓ not on the checklist (3DS/PS2) |
+| ⬜ | Tales of the Abyss | 2005 | ❓ not on the checklist (3DS/PS2) · Remake 'Tales of the Abyss Reprise' announced 10 Dec 2026 for PS5, Xbox Series, Switch 2, PC, 2027 (target) (checked 2027-01-01) |
 | ✅ | Tales of Vesperia | 2008 | Nintendo Switch |
 | ✅ | Tales of Graces | 2009 | Nintendo Switch |
 | ✅ | Tales of Xillia | 2011 | Nintendo Switch, PlayStation 3 |
@@ -554,7 +555,7 @@ Series Tracker tab – mainline entries released in the West
 | 💻 | Tales of Arise | 2021 | Owned on Steam; platform decision open |
 | ✅ | Tales of Eternia | 2000 | Nintendo Switch |
 
-## Trails (The Legend of Heroes) — 7/14 (+3 💻 Steam)
+## Trails (The Legend of Heroes) — 7/15 (+3 💻 Steam)
 
 Series Tracker tab
 
@@ -562,7 +563,7 @@ Series Tracker tab
 |---|---|---|---|
 | ✅ | The Legend of Heroes: Trails in the Sky | 2004 | Nintendo Switch |
 | 💻 | The Legend of Heroes: Trails in the Sky SC | 2006 | On Steam |
-| ⬜ | The Legend of Heroes: Trails in the Sky the 3rd | 2007 | ❓ not on the checklist |
+| ⬜ | The Legend of Heroes: Trails in the Sky the 3rd | 2007 | ❓ not on the checklist · Remake announced by Falcom, Dec 2026 (platforms / date not announced; Gematsu) (checked 2027-01-01) |
 | ✅ | The Legend of Heroes: Trails from Zero | 2010 | Nintendo Switch |
 | ✅ | The Legend of Heroes: Trails to Azure | 2011 | Nintendo Switch |
 | 💻 | The Legend of Heroes: Trails of Cold Steel | 2013 | On Steam – PS4 disc only if cheap |
@@ -575,6 +576,7 @@ Series Tracker tab
 | ✅ | The Legend of Heroes: Trails beyond the Horizon | 2024 | Nintendo Switch |
 | ✅ | The Legend of Nayuta: Boundless Trails | 2012 | Nintendo Switch |
 | ✅ | Trails in the Sky 2nd Chapter | 2026 | Nintendo Switch 2 |
+| ⬜ | The Legend of Heroes: Trails beyond the Horizon II | 2027 | Announced Dec 2026 for PS5, Switch 2, PC: 2027 in Japan, no Western release or publisher yet, physical format unknown. Target once a Western release is announced (checked 2027-01-01) |
 
 ## Star Ocean — 4/6
 
@@ -977,5 +979,5 @@ Owned in full so far. ❓ State of Decay as a tracked full run was not stated ex
 |---|---|---|---|
 | ✅ | State of Decay | 2013 | Xbox One |
 | ✅ | State of Decay 2 | 2018 | Xbox One |
-| ⬜ | State of Decay 3 |  | Upcoming; Undead Labs now independent (Sep 2026) – no longer first-party |
+| ⬜ | State of Decay 3 |  | Upcoming; Undead Labs now independent (Sep 2026) – no longer first-party · PC Early Access 2 Mar 2027 (Secret Mode); consoles at 1.0, no date (checked 2027-01-01) |
 

@@ -310,7 +310,7 @@ title = "Forza Horizon 6"
 platforms = ["Xbox Series X|S"]
 priority = "high"
 group = "First-party"
-note = "scope layer 1 (Forza / Playground); Released 19 May 2026"
+note = "scope layer 1 (Forza / Playground); Released 19 May 2026 · Fact: the PS5 version (26 Jan 2027, Premium early access 21 Jan) gets a real disc, not code-in-box; a download is still needed to start (Playground, 8 Oct 2026). The Xbox plan is unchanged (checked 2027-01-01)"
 
 [[target]]
 title = "Minecraft: Xbox One Edition"
@@ -352,7 +352,7 @@ priority = "low"
 group = "First-party"
 plan = "Xbox disc only if really cheap later"
 state = "watching"
-note = "scope layer 1 (Fable / Playground); PS5 copy pre-ordered (see Part 1) · Delayed to 23 Feb 2027 (PS5, Xbox Series, PC) (checked 2026-09-28) · Still 23 Feb 2027 (checked 2026-10-01) · Still 23 Feb 2027. Xbox Play Anywhere: yes (per Xbox Wire, via VGC) (checked 2026-11-01) · Still 23 Feb 2027 (no delay news) (checked 2026-12-01)"
+note = "scope layer 1 (Fable / Playground); PS5 copy pre-ordered (see Part 1) · Delayed to 23 Feb 2027 (PS5, Xbox Series, PC) (checked 2026-09-28) · Still 23 Feb 2027 (checked 2026-10-01) · Still 23 Feb 2027. Xbox Play Anywhere: yes (per Xbox Wire, via VGC) (checked 2026-11-01) · Still 23 Feb 2027 (no delay news) (checked 2026-12-01) · Still 23 Feb 2027; no new delay found (checked 2027-01-01)"
 play_anywhere = true
 
 [[target]]
@@ -555,7 +555,7 @@ platforms = ["Xbox Series X|S"]
 priority = "medium"
 group = "First-party"
 plan = "used disc"
-note = "scope layer 1 (Ninja Theory); Ninja Theory at risk of closure (Sep 2026) · Amazon.de lists the Xbox Series version only as a download code; no EU disc found (checked 2026-09-28) · physical Xbox Series X|S + PS5 edition announced via Limited Run Games (May 2025) – Microsoft itself released no disc; Xbox disc contents not confirmed yet (checked 2026-09-29) · Limited Run Games Xbox disc contents still unconfirmed (no unboxing / Does It Play? entry found). Xbox proposed closing Ninja Theory on 22 Sep 2026 after two sale deals fell through (consultation to year end) (checked 2026-10-01) · Xbox Play Anywhere: yes (Xbox Game Studios / Bethesda title) (checked 2026-10-02) · Still no source that the Limited Run Xbox disc holds the full game; no EU retail disc found; Ninja Theory still in UK redundancy consultation (23 Oct 2026), no buyer (checked 2026-11-01) · Still no source on whether the Limited Run Xbox disc holds the full game. Ninja Theory: buyer search failed, layoffs since Oct 2026; reports say the studio is being closed (checked 2026-12-01)"
+note = "scope layer 1 (Ninja Theory); Ninja Theory at risk of closure (Sep 2026) · Amazon.de lists the Xbox Series version only as a download code; no EU disc found (checked 2026-09-28) · physical Xbox Series X|S + PS5 edition announced via Limited Run Games (May 2025) – Microsoft itself released no disc; Xbox disc contents not confirmed yet (checked 2026-09-29) · Limited Run Games Xbox disc contents still unconfirmed (no unboxing / Does It Play? entry found). Xbox proposed closing Ninja Theory on 22 Sep 2026 after two sale deals fell through (consultation to year end) (checked 2026-10-01) · Xbox Play Anywhere: yes (Xbox Game Studios / Bethesda title) (checked 2026-10-02) · Still no source that the Limited Run Xbox disc holds the full game; no EU retail disc found; Ninja Theory still in UK redundancy consultation (23 Oct 2026), no buyer (checked 2026-11-01) · Still no source on whether the Limited Run Xbox disc holds the full game. Ninja Theory: buyer search failed, layoffs since Oct 2026; reports say the studio is being closed (checked 2026-12-01) · Still unresolved: EU retailer listings (MediaMarkt NL 'code in the box', Alza 'physical version with download key') point to code-in-box for the Xbox version, but there's no official statement (checked 2027-01-01)"
 verify = "verify the EU Xbox box contains a real disc, not a code – if code-in-box, treat like Avowed"
 play_anywhere = true
 
@@ -810,7 +810,7 @@ priority = "medium"
 group = "OG Xbox BC"
 plan = "disc (store status unverified, likely disc only)"
 state = "watching"
-note = "Xbox Store: BC (Xbox One/Series X|S, added Nov 2021 for Xbox's 20th anniversary) and still purchasable digitally today — not disc-only; B – OG Xbox exclusive, BC; On my wish list (checked 2026-09-28) · No 2026 delisting news; still BC + digitally listed (checked 2026-10-01) · No delisting announced; still BC + digitally listed (checked 2026-11-01)"
+note = "Xbox Store: BC (Xbox One/Series X|S, added Nov 2021 for Xbox's 20th anniversary) and still purchasable digitally today — not disc-only; B – OG Xbox exclusive, BC; On my wish list (checked 2026-09-28) · No 2026 delisting news; still BC + digitally listed (checked 2026-10-01) · No delisting announced; still BC + digitally listed (checked 2026-11-01) · No delisting or backward-compatibility change announced (checked 2027-01-01)"
 
 [[target]]
 title = "Otogi 2: Immortal Warriors"
@@ -819,7 +819,7 @@ priority = "medium"
 group = "OG Xbox BC"
 plan = "disc (store status unverified, likely disc only)"
 state = "watching"
-note = "Xbox Store: BC (Xbox One/Series X|S, added Nov 2021 for Xbox's 20th anniversary) and still purchasable digitally today — not disc-only; B – OG Xbox exclusive, BC; On my wish list (checked 2026-09-28) · No 2026 delisting news; still BC + digitally listed (checked 2026-10-01) · No delisting announced; still BC + digitally listed (checked 2026-11-01)"
+note = "Xbox Store: BC (Xbox One/Series X|S, added Nov 2021 for Xbox's 20th anniversary) and still purchasable digitally today — not disc-only; B – OG Xbox exclusive, BC; On my wish list (checked 2026-09-28) · No 2026 delisting news; still BC + digitally listed (checked 2026-10-01) · No delisting announced; still BC + digitally listed (checked 2026-11-01) · No delisting or backward-compatibility change announced (checked 2027-01-01)"
 
 [[target]]
 title = "Conker: Live & Reloaded"
@@ -2357,7 +2357,7 @@ platforms = ["Xbox Series X|S"]
 priority = "someday"
 group = "Series runs – State of Decay"
 state = "undecided"
-note = "Undead Labs now independent; no longer first-party (Sep 2026) – series-on-one-platform rule would still put it on Xbox · Out in 2027 on Xbox Series, PS5 and Steam; Game Pass day one (checked 2026-09-28) · Still 2027 on Xbox Series, PS5, PC; no physical format announced (checked 2026-10-01) · Still 2027 on Xbox Series / PS5 / PC; closed beta (PC first) before the end of 2026; no physical edition announced (checked 2026-11-01)"
+note = "Undead Labs now independent; no longer first-party (Sep 2026) – series-on-one-platform rule would still put it on Xbox · Out in 2027 on Xbox Series, PS5 and Steam; Game Pass day one (checked 2026-09-28) · Still 2027 on Xbox Series, PS5, PC; no physical format announced (checked 2026-10-01) · Still 2027 on Xbox Series / PS5 / PC; closed beta (PC first) before the end of 2026; no physical edition announced (checked 2026-11-01) · Publisher is now Secret Mode (Undead Labs left Xbox). PC Early Access from 2 Mar 2027 (Steam / Xbox PC). PS5 and Xbox Series versions only arrive with 1.0, which has no date; no physical edition announced (checked 2027-01-01)"
 
 [[target]]
 title = "Project Gotham Racing"
@@ -2580,4 +2580,4 @@ priority = "medium"
 group = "Shooter console suggestions"
 plan = "disc — Xbox Series X or PS5, see question ace-combat"
 state = "undecided"
-note = "Suggested (review 2026-10-02, question ace-combat): out 2 Oct 2026 on PS5, Xbox Series X|S and PC (no Switch); Standard and Deluxe on disc for both consoles; Bandai Namco discs don't convert via Disc-to-Digital (yet) (checked 2026-10-02) · Xbox Play Anywhere: not confirmed — the Xbox store page lists Xbox Series X|S only and the PC version is on Steam, so probably no; Bandai Namco still not in Disc-to-Digital (checked 2026-11-01)"
+note = "Suggested (review 2026-10-02, question ace-combat): out 2 Oct 2026 on PS5, Xbox Series X|S and PC (no Switch); Standard and Deluxe on disc for both consoles; Bandai Namco discs don't convert via Disc-to-Digital (yet) (checked 2026-10-02) · Xbox Play Anywhere: not confirmed — the Xbox store page lists Xbox Series X|S only and the PC version is on Steam, so probably no; Bandai Namco still not in Disc-to-Digital (checked 2026-11-01) · Bandai Namco joined Xbox Disc-to-Digital on 14 Dec 2026 (Elden Ring, Dark Souls II/III, …). Only one outlet (Beebom) lists Ace Combat 8 in the batch, and Windows Central's list doesn't include it, so check the Xbox Disc-to-Digital list before relying on it (checked 2027-01-01)"

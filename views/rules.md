@@ -698,9 +698,9 @@ Switch is first choice for JRPGs and for anything that has a real Switch cart.
 
 _Why:_ Best physical line-up; carts are complete and play on Switch 2.
 
-73 targets — ⬜ 65 · 🕒 0 · ✅ 7 · ➖ 1
+74 targets — ⬜ 66 · 🕒 0 · ✅ 7 · ➖ 1
 
-<details><summary>65 open</summary>
+<details><summary>66 open</summary>
 
 | Title | Platform | Prio | State |
 |---|---|---|---|
@@ -751,6 +751,7 @@ _Why:_ Best physical line-up; carts are complete and play on Switch 2.
 | Skyrim Special Edition | Xbox One | someday |  |
 | Spyro Reignited Trilogy | Nintendo Switch | low |  |
 | Stray | Nintendo Switch | low |  |
+| Tales of the Abyss Reprise | Nintendo Switch 2, PlayStation 5 | low | watching |
 | The Legend of Heroes: Trails into Reverie | Nintendo Switch | low |  |
 | The Legend of Heroes: Trails of Cold Steel III | Nintendo Switch | low |  |
 | The Legend of Heroes: Trails of Cold Steel IV | Nintendo Switch | low |  |
@@ -780,9 +781,9 @@ _Why:_ A Game-Key Card is only a download licence in a box; the disc is the real
 
 _Precedents:_ Pragmata, Onimusha: Way of the Sword, Full Metal Schoolgirl → PS5 · Bravely Default HD Remaster, Brigandine Abyss, Granblue Fantasy: Relink bought as GKC (JRPGs) · Kingdom Hearts Collection (Switch 2 GKC) → Kingdom Hearts All-In-One Package on PS4, every game on disc (2026-10-08)
 
-39 targets — ⬜ 33 · 🕒 1 · ✅ 5 · ➖ 0
+41 targets — ⬜ 35 · 🕒 1 · ✅ 5 · ➖ 0
 
-<details><summary>33 open</summary>
+<details><summary>35 open</summary>
 
 | Title | Platform | Prio | State |
 |---|---|---|---|
@@ -804,11 +805,13 @@ _Precedents:_ Pragmata, Onimusha: Way of the Sword, Full Metal Schoolgirl → PS
 | Metroid Ravenous | Nintendo Switch 2 | high | watching |
 | Monster Hunter Wilds | PlayStation 5 | medium |  |
 | Persona 3 Reload | PlayStation 5, Nintendo Switch 2 | high | undecided |
+| Persona 4 Revival | PlayStation 5, Nintendo Switch 2 | medium | undecided |
 | Persona 6 | PlayStation 5, Nintendo Switch 2 | low | watching |
 | Pokémon Winds | Nintendo Switch 2 | high | watching |
 | Resident Evil Requiem | PlayStation 5 | high |  |
 | Star Wars Outlaws | PlayStation 5 | medium |  |
 | Tales of Arise | PlayStation 5, Nintendo Switch 2 | high | undecided |
+| Tales of the Abyss Reprise | Nintendo Switch 2, PlayStation 5 | low | watching |
 | Tomb Raider: Legacy of Atlantis | PlayStation 5 | medium | watching |
 | Wo Long: Fallen Dynasty | PlayStation 5 | medium |  |
 | Xenoblade Genesis | Nintendo Switch 2 | high | watching |
@@ -838,9 +841,9 @@ _Precedents:_ Older Nintendo series entries listed as optional only (nintendo-re
 
 PlayStation gets exclusives plus multiplatform games worth having on disc.
 
-202 targets — ⬜ 196 · 🕒 2 · ✅ 4 · ➖ 0
+204 targets — ⬜ 198 · 🕒 2 · ✅ 4 · ➖ 0
 
-<details><summary>196 open</summary>
+<details><summary>198 open</summary>
 
 | Title | Platform | Prio | State |
 |---|---|---|---|
@@ -853,6 +856,7 @@ PlayStation gets exclusives plus multiplatform games worth having on disc.
 | Ape Escape 2 | PlayStation 2 | medium |  |
 | Ape Escape 3 | PlayStation 2 | low |  |
 | Arc the Lad: Twilight of the Spirits | PlayStation 2 | low |  |
+| Armored Core: Prisoner's Vigil | PlayStation 5 | low | watching |
 | Armored Core VI: Fires of Rubicon | PlayStation 5 | medium |  |
 | Assassin's Creed | PlayStation 3 | low |  |
 | Assassin's Creed Shadows | PlayStation 5 | medium |  |
@@ -1011,6 +1015,7 @@ PlayStation gets exclusives plus multiplatform games worth having on disc.
 | Syphon Filter | PlayStation | low |  |
 | Tales of Arise | PlayStation 5, Nintendo Switch 2 | high | undecided |
 | Tales of Symphonia Chronicles | PlayStation 3 | medium |  |
+| Tales of the Abyss Reprise | Nintendo Switch 2, PlayStation 5 | low | watching |
 | Tales of Zestiria | PlayStation 4 | medium |  |
 | Tearaway Unfolded | PlayStation 4 | low |  |
 | Tenchu: Stealth Assassins | PlayStation | low |  |
@@ -1304,9 +1309,9 @@ Xbox One / Series discs carry a Disc-to-Digital licence — a reason to buy Micr
 
 _Why:_ One revocable licence per disc; licence moves if the disc is claimed elsewhere → don't lend discs casually.
 
-56 targets — ⬜ 17 · 🕒 0 · ✅ 38 · ➖ 1
+57 targets — ⬜ 18 · 🕒 0 · ✅ 38 · ➖ 1
 
-<details><summary>17 open</summary>
+<details><summary>18 open</summary>
 
 | Title | Platform | Prio | State |
 |---|---|---|---|
@@ -1315,6 +1320,7 @@ _Why:_ One revocable licence per disc; licence moves if the disc is claimed else
 | Dead Rising 3 | Xbox One | low |  |
 | Deadpool | Xbox One | high |  |
 | Dishonored | xbox-modern | low |  |
+| Elden Ring | PlayStation 5 | high |  |
 | F1 2021 | Xbox One | low |  |
 | Ghostwire: Tokyo | xbox-modern | low |  |
 | Indiana Jones and the Great Circle | xbox-modern | low |  |
@@ -1442,7 +1448,15 @@ Non-backward-compatible discs (PGR, Forza Motorsport 1–4, Jet Set Radio Future
 
 Code-in-a-box only sealed/new, at or below the Xbox Store sale price, EU/DACH box; redeem immediately; doesn't count toward disc runs.
 
-3 targets — ⬜ 0 · 🕒 1 · ✅ 2 · ➖ 0
+5 targets — ⬜ 1 · 🕒 1 · ✅ 3 · ➖ 0
+
+<details><summary>1 open</summary>
+
+| Title | Platform | Prio | State |
+|---|---|---|---|
+| Senua's Saga: Hellblade II | Xbox Series X\|S | medium |  |
+
+</details>
 
 ### Digital-only → Game Pass first `digital-only-game-pass`
 
