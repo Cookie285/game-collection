@@ -669,6 +669,22 @@
 ],
 "pv": 2
 },
+"armored core prisoner s vigil|PlayStation 5": {
+"title": "Armored Core: Prisoner's Vigil",
+"platform": "PlayStation 5",
+"image": "codxcp",
+"igdb_id": 434491,
+"name": "Armored Core Prisoner's Vigil",
+"plats": [
+6,
+167,
+169
+],
+"score": 7,
+"checked": "2027-01-01",
+"v": 3,
+"pv": 2
+},
 "armored core vi fires of rubicon|PlayStation 5": {
 "title": "Armored Core VI: Fires of Rubicon",
 "platform": "PlayStation 5",
@@ -7077,7 +7093,7 @@
 "name": null,
 "plats": null,
 "score": 0,
-"checked": "2026-10-02",
+"checked": "2027-01-01",
 "v": 3
 },
 "gears of war judgment|Xbox 360": {
@@ -17668,6 +17684,23 @@
 49,
 130
 ],
+"pv": 2
+},
+"tales of the abyss reprise|Nintendo Switch 2": {
+"title": "Tales of the Abyss Reprise",
+"platform": "Nintendo Switch 2",
+"image": "codxb7",
+"igdb_id": 434453,
+"name": "Tales of the Abyss Reprise",
+"plats": [
+6,
+167,
+169,
+508
+],
+"score": 7,
+"checked": "2027-01-01",
+"v": 3,
 "pv": 2
 },
 "tales of vesperia definitive edition|Nintendo Switch": {
